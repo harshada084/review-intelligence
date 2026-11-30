@@ -1,0 +1,101 @@
+no,review_id,comment,english,my_category
+1,d6648a0d558fa3ea3001f62854126a6b,Loja atenciosa! Produto chegou no prazo e em perfeitas condições.,Attentive store! Product arrived on time and in perfect condition.,positive
+2,0e7fa08b4fb918001c116540de8f5f70,entregue dentro do prazo super recomendo,"Delivered on time, highly recommend.",positive
+3,c16721d3b44f179eacc3a87561a0125b,chegou no prazo,arrived on time,positive
+4,f94557e610a4cee8241894f72d9a33df,"O produto comprado demorou demais, fiquei irritado ....","The product I bought took too long to arrive, I got annoyed....",late_delivery
+5,c955e2cc34c426fa5f1fbf87ec428500,Muito bom. Nunca tive problemas. Parabéns pela eficiência.,Very good. I've never had any problems. Congratulations on your efficiency.,positive
+6,ab5e4dc71186efec71ed96af93b49579,"O produto veio em perfeito estado e está funcinando adequadamente, porém vem com muitos APP,s e com isso sua memória interna veio muito cheia, necessitando deletá-los para poder instalar o que deseja.","The product arrived in perfect condition and is functioning properly, however it comes with many apps, which has filled its internal memory, requiring me to delete them in order to install the desired ones.",quality
+7,f35a049c9dee9ae2cc69b6ee56301190,otimo,excellent,positive
+8,e1138f8b6ac36e61a4737cfb17c4e171,Excelente,Excellent,positive
+9,1274b506a5525dd603abe261d5c71ed1,A capa veio danificada. Colada. Já abri reclamação e aguardo o reembolso do meu dinheiro.,The cover arrived damaged. It was glued on. I've already filed a complaint and am waiting for a refund.,wrong_or_damaged
+10,4f22ea4e986617a15be41c1940a1a3a4,Saiu tudo conforme o combinado loja nota 10.... pode compra sem medo.,"Everything went as planned, the store gets a 10/10... you can buy without fear.",positive
+11,c016cff7d68980ae3c0bb12465472460,Muito bom,Very good,positive
+12,8aa43efae32b9a8269e8b40100227a40,"Bons produtos, preços razoáveis, contudo o rastreamento do pedido é completamente ineficiente.","Good products, reasonable prices, however the order tracking is completely inefficient.",positive
+13,5f60c2fa01f9b1b196d28fc3b830f885,Chegou antes do prazo e é muito lindo,It arrived ahead of schedule and it's very beautiful.,positive
+14,a72d866f4bd81486b32ca67064700a71,Parabéns chegou dentro do prazo e produto de qualidades,"Congratulations, it arrived on time and the product is of good quality.",positive
+15,f633617cbc2c88b26aa55863917c9021,Pratico fácil de lavar bem compacto. Minha esposa amou .recomendo,"Practical, easy to wash, very compact. My wife loved it. I recommend it.",positive
+16,b48cf87fe292aa1f38b66a4aa3d48de1,Cadeira resistente confortável porem um pouco pesada... Recomendo!,"Sturdy and comfortable chair, but a little heavy... I recommend it!",positive
+17,e151f8711597ae26277ea550fe23351f,Prazo de entrega amplo demais. Mas comprei sabendo disso. Produto entregue no tempo certo.,The delivery time was far too long. But I knew that when I bought it. The product was delivered on time.,positive
+18,7f8e9e4244bb5b094ef2d74be6b22f5d,"Não usei o produto ainda, mas pareceu um pouco frágil.","I haven't used the product yet, but it seems a bit fragile.",quality
+19,94c0e9eae0f6b2c3c12026ac9bd85c70,comprei a cadeira em corino e veio em tecido!,"I bought a chair in faux leather, but it came in fabric!",wrong_or_damaged
+20,122cd8233139e0759b48a0cc738290c6,"valeu, as carlotas vieram intatas","Thanks, the carlots arrived intact.",positive
+21,19619b6048127b31e46773bc1b7db961,Otimo,Excellent,positive
+22,0949265c21e6a831fc7297e2c9b5abd3,Excelente,Excellent,positive
+23,fbc52e97549347f29bc335fc3138b09c,Não entrega.,No delivery.,not_received
+24,9d14b1424ca737608bc50f9d3c1a78bb,"Produto de boa qualidade, exatamente conforme anunciado, e o preço baixo é uma atrativo a mais.","The product is of good quality, exactly as advertised, and the low price is an added attraction.",positive
+25,0edc23e9529edd08499f928a256811e4,PRODUTO DE ÓTIMA QUALIDADE.,PRODUCT OF EXCELLENT QUALITY.,positive
+26,ae189ffeb813482725348ec22b920d41,"Adc. ao carrinho 2 pneus separadamente. Por se tratar da mesma loja, juntaram em 1 NF e 1 envio. Porém chegou apenas 1 pneu. Onde consta o peso na nota de 11k dos 2 e de despacho 5k. Ou seja,só veio 1","I added 2 tires to my cart separately. Because it was from the same store, they combined them into 1 invoice and 1 shipment. However, only 1 tire arrived. The invoice states a weight of 11kg for both tires, while the shipping weight is 5kg. In other words, only 1 arrived.",not_received
+27,6b67065ee28774c1e25a90473721380f,Produto de boa qualidade e entregaram antes do prazo.,The product is of good quality and was delivered ahead of schedule.,positive
+28,a1d9aa7274e2d6060279144778e95db5,.,.,other
+29,8fb1fbf8f329ea45d50a1fe7f09c3a16,"Balança muito bonita, prática e confiável na sua informação do peso.","A very nice scale, practical and reliable in its weight information.",positive
+30,1021c89ce12755c4c2fba9e8236435c5,Produto muito bom! Recomendo.,Excellent product! I recommend it.,positive
+31,5d2e4b2e1347683843d8da6af8ef4c6f,Comprei duas bolsas mais só recebi 1.... tive problema com a entrega mandei vários e-mails e não recebi nenhuma resposta. Estou muito insatisfeita,"I bought two bags but only received one... I had a problem with the delivery, I sent several emails and received no response. I am very dissatisfied.",not_received
+32,c7c1bc1196ebf0e402f0bdf799769829,Produto Velho. Parece que foi recuperado,Old product. Looks like it's been refurbished.,quality
+33,5cb48a77d5334f597153e0de0648bb6e,Nao gostei. Por motivo da demora na entrega e tive que busca no correio,"I didn't like it. Due to the delay in delivery, I had to pick it up at the post office.",late_delivery
+34,216b176eb6583a260edf21dc0217779e,O suporte para cartão de memoria não funcionou. não encaixa o cartão de memoria.,The memory card slot didn't work; the memory card wouldn't fit.,quality
+35,627789e741d234f5effaf419f7d983f3,"eu recebi e fiquei com a mercadoria porque estava precisando muito mas acho que me mandaram errado, na foto quando comprei mostrava 2 lugares sapateira e prateleira mas veio faltando,","I received and kept the merchandise because I really needed it, but I think they sent me the wrong thing. The photo when I bought it showed two compartments, a shoe rack and a shelf, but it was missing.",quality
+36,c53220cbfb0598f723d5ab1c7db956c4,ainda não recebemos o produto,We have not yet received the product.,not_received
+37,ae2a700dcfef1db910c3b848974dc7b3,Chegou antes do prazo. Boa qualidade.,It arrived ahead of schedule. Good quality.,positive
+38,b4a88b12d43e148a6f8f9419e72d6a89,"As imagens pareciam de melhor qualidade, mas pelo preço está valendo.","The images seemed to be of better quality, but for the price it's worth it.",positive
+39,7726fae728fd0f78fb80805a6424cce0,"O prazo estava para 21 dias úteis de entrega, mas me entregaram em menos de 10 dias uteis, referente a qualidade, ñ tenho nada a reclamar, veio tudo bem embalado e atendendo minhas expectativas .","The delivery deadline was 21 business days, but it was delivered in less than 10 business days. Regarding quality, I have no complaints; everything was well packaged and met my expectations.",positive
+40,ba575b86e9e0d161a55293471f12b6ef,"Tudo certo, mas o produto bem que poderia vir embrulhado pra não chamar atenção.","Everything's fine, but the product could have been wrapped up so it wouldn't attract attention.",other
+41,73dbc0fa76cf30cac782f9278c66fef0,"Parabéns para loja pela rapidez,eu recomendo muito","Congratulations to the store for the speed, I highly recommend them.",positive
+42,a2855f2552a270faa4bec1c88fe8d2e2,não foi o produto que visualizei não compro mais nada pela internet nesta lojha,This was not the product I saw; I will not buy anything else online from this store.,other
+43,a3ee01e5ed1c50bee12b1b82b79b31bf,Recebi o produto corretamente conforme compra .,I received the product correctly as ordered.,positive
+44,ce5506a3d7ec72f7bc4791b5d3b0f26e,"Chegou no prazo, produto de boa qualidade.","It arrived on time, and the product is of good quality.",positive
+45,1f2a9abf5f2296b1f1b7cd1daf73ee0c,Um dos marcadores veio faltando as 4 peças de marcar os pontos,One of the score markers was missing the 4 pieces needed to mark the points.,quality
+46,b0d1059ad1d1ec0bd69e6778587c9c7a,Adorei a chaleira. Muito linda.,I loved the kettle. It's very pretty.,positive
+47,b5292206f96cd5d97359940203a0b510,foi entregue um dos produtos. o outro não foi entregue.,One of the products was delivered. The other was not delivered.,not_received
+48,1428be7311b36f50ac0606369d9b7890,produto bem inferior n gostei achei péssimo.................,"This product was of very poor quality, I didn't like it, I thought it was terrible.................",quality
+49,979c30b732f0db14d11c606047856dbc,"Depois que a lannister adotou essas forma de venda, se tornando uma Mercado Livre, o relacionamento e os produtos raramente chegam corretos, tive sorte com esse teclado mas o monitor que comprei nao.","After Lannister adopted this sales method, becoming like Mercado Livre (a Brazilian online marketplace), the relationship and the products rarely arrive correctly. I was lucky with this keyboard, but not with the monitor I bought.",other
+50,e2cce468621dbd03aafcaa4268d412c3,O produto foi entregue no prazo. Mas ele veio num amarelo bem feio.,The product was delivered on time. But it came in a really ugly yellow color.,quality
+51,b415039bb925eea89722e0acb17b4657,Feliz com a aquisição.,Happy with the purchase.,positive
+52,9b8c81f680374b4b9e99ab4b8822d4b3,"Vendedor sério, produto de ótima qualidade, chegou uma semana antes do prazo estimado. Nota 10.","Serious seller, excellent quality product, arrived a week earlier than estimated. 10 out of 10.",positive
+53,ad44154536b6ada339db4dd4e7ff7d70,Excelente produto!,Excellent product!,positive
+54,d226f70698baa126002465856874899c,Bom produto!,Good product!,positive
+55,f0b29dcdd31d25bc3023b8c823a2dc69,A qualidade do produto não ficou a contento,The product quality was not satisfactory.,quality
+56,7dd163fe175817e9e57f965a4382ecab,Boa compra.,Good purchase.,positive
+57,8e80d8cab7132baacda984284cde0c8d,"A mercadoria chagou antes do informado, o que foi bom.","The merchandise arrived earlier than expected, which was good.",positive
+58,75ee2eb06a5a7fcce52cb67ddc6506ab,"Entrega muito rápido, e produto excelente","Very fast delivery, and excellent product.",positive
+59,a1c1d42b3455fa06424b89f557e10b64,Sempre comprei pela lannister.Nunca tive problema. Recomendo.,I've always bought from Lannister. I've never had a problem. I recommend them.,positive
+60,7b8b935be7d60fd808be4d40f1c23361,...,...,other
+61,2a3150bfa653884b5a94b73bc7bfe5a0,Ainda nao chegou,It hasn't arrived yet.,not_received
+62,eb301c2cf3271ce8af7fe5aab12e4e70,Recebido antes do prazo estipulado.. obrigada,Received before the estimated date. Thank you.,positive
+63,a340f90364bbd6157a8d62d9cc34aa4c,"Insatisfeita c a entrega, pois paguei o frete. É tive que ir retirar na lj dos correios.","I'm dissatisfied with the delivery, as I paid for shipping. I had to pick it up at the post office.",late_delivery
+64,a874129f4f520e67142da5a06e4618b0,"Pessoal, o imã não colo o suficiente para aguentar o peso de um celular. Tive que usar outra cola mais forte.","Guys, the magnet wasn't sticky enough to hold the weight of a cell phone. I had to use a stronger glue.",quality
+65,f15bc301c40eb102bc626fb776c32f51,Recebi o produto 3 dias após ter efetuado a compra. O toalha de mesa é bonita e a qualidade pelo preço que está é excelente..,I received the product 3 days after making the purchase. The tablecloth is beautiful and the quality for the price is excellent.,positive
+66,642836d30a12da933b7331872c6494e9,Produto intacto! Entregue no prazo!,Product arrived intact! Delivered on time!,positive
+67,a64093c66672083c65051fc362ba3016,Infelizmente nenhum dos pinos serviu para o meu note,"Unfortunately, none of the pins worked for my laptop.",quality
+68,18d7eb1fd03118650e3c018926bdfe8d,"Boa noite, fiz a compra de 2 pendentes e chegou somente 1 no dia 30/11. Gostaria de saber qual o cod de rastreio do pendente que está faltando. Att","Good evening, I purchased 2 pendants and only 1 arrived on November 30th. I would like to know the tracking number for the missing pendant. Sincerely,",not_received
+69,629fe3d363e11283c24ab12d9f5e8775,Enviaram para o correio mas não me avisaram quando chegamos já tinham devolvido agora ficamos sem o kit q era importante para agente queríamos muito o kit paguei para receber em casa e não nos correio,"They sent it by mail but didn't notify me; when we arrived it had already been returned. Now we're without the kit, which was important to us. We really wanted the kit; I paid for home delivery, not mail delivery.",other
+70,89229ecfab701ba433e52b3b5ddadd4e,"Meu produto não veio novo, veio embalado em uma caixa de sapato.",My product wasn't new; it came packaged in a shoebox.,quality
+71,d82da3d7a8fe89d15794f2574c85c758,A EMPRESA ENVIOU DOIS (2) NUMEROS DE SEDEX E ALERTOU QUE DEVERIA RECEBER OS DOIS. RECEBI O PRIMEIRO COM UMA CAIXA VAZIA COM UM BILHETE ESCRITO A MAO. O SEDEX INFORMA QUE NAO RECEBEU OUTRA MERCADORIA.,The company sent two (2) SEDEX numbers and warned that I should receive both. I received the first one with an empty box and a handwritten note. SEDEX reports that it did not receive any other merchandise.,not_received
+72,15a16e02b823f7198930cd7ec917cc57,"Super recomendo, ótimo produto.","I highly recommend it, great product.",positive
+73,a80faddcc113970f15cb22975747a00e,Ótimo...melhor que eu esperava,Great...better than I expected.,positive
+74,ba394626e5bca7b462dfe6ea2e6a86fd,"Voltarei a comprar com o vendedor, produto perfeito, chegou muito antes do prazo! Muito grata.","I will buy from this seller again, the product is perfect and arrived much earlier than expected! Thank you so much.",positive
+75,06d9039ab6aebe0fd9715f3a0cbbc7dc,Tudo correto,Everything is correct.,positive
+76,d119e6b4a9e52919e34305103c37c4fd,"Produto conforme anunciado, a entrega foi feita em menos de 48 horas.","Product as advertised, delivery was made in less than 48 hours.",positive
+77,1a44bf65961386f5d69c3e630f293d2b,"Boneco bom,mas é um pouco pesado para criança de 2/3 anos. Fiz a devolução pq vi outro mais barato","The doll is good, but it's a bit heavy for a 2/3 year old. I returned it because I saw another one that was cheaper.",other
+78,4994d97624335dd1843253bd47f494e1,entregue antesdo previsto,delivered ahead of schedule,positive
+79,f33cb8302cb3ae240e43c9832a462aa4,"Produto entregue mal embalado, sem descrição de frágil, os copos chegaram todos quebrados, aos cacos, estou tentando resolução pelo site e telefone baratheon sem resposta.","The product was delivered poorly packaged, with no indication of fragility. The glasses arrived all broken, in pieces. I'm trying to resolve this through the Baratheon website and by phone without success.",quality
+80,8ea891563ff2e29222783cd691e9d0b8,"Chegou mais rápido que o prazo previsto, fiquei muito feliz com isso. Ja estou usando o produto e gostei muito. Ja comprei outras vezes no baratheon e vou continuar comprando. Site de muita confiança!","It arrived faster than expected, I was very happy about that. I'm already using the product and I really like it. I've bought from Baratheon before and I will continue to buy from them. Very trustworthy website!",positive
+81,64a9dde7d32b82c4fee2d893e790ad3f,"A única coisa chata é que eles cobram frete e não entregam, tive que retirar nos correios.",The only annoying thing is that they charge for shipping and don't deliver; I had to pick it up at the post office.,other
+82,2e6ec612df2ad503c839b73a704566cf,Ouve um problema e a entrega não foi realizada quero o reembolso,There was a problem and the delivery was not made; I want a refund.,service_refund
+83,79b2a1a6d0e02974ac3cc8446c98ac1c,"Está mercadoria foi pedida duas vezes por engano. Pedi o cancelamento de um deles, porém não foi efetivado e não me deram resposta. Resultado estou com 6 peças idênticas do produto. Fiquei indignada.","This item was ordered twice by mistake. I requested a cancellation for one of them, but it wasn't processed and I received no response. As a result, I have 6 identical pieces of the product. I am outraged.",other
+84,261fef8659a713ae228c16b9b63bd706,"Recomendo , o produto chegou antes da data prevista para a entrega. Parabéns.",I recommend it; the product arrived before the expected delivery date. Congratulations.,positive
+85,5a81bfd4af6c2949949b59933ce12a5b,"Ótimo produto gostei muito, leve e super confortável.","Great product, I really liked it, lightweight and super comfortable.",positive
+86,5827cd4acc1614165a4ab9fb6b3db106,"O tapete é como descrito, porém veio no tamanho errado. O pedido era 2x2,5 e veio 1x1,5","The rug is as described, however it arrived in the wrong size. The order was for 2x2.5 meters and it arrived as 1x1.5 meters.",quality
+87,59398fe630bce3bce7dd6faf226a3d2f,Gostei,I liked,positive
+88,a141c387378552fa05aeaf9b90a5d10b,tudo conforme o previsto.,Everything as planned.,positive
+89,f3855b735f84ac616f7e75519053958a,"Só teve problemas com os correios que fizeram 5 tentativas para entregar a mercadoria , mas fora isso , todo o resto foi bom !!!","The only problem was with the postal service, which made 5 delivery attempts, but other than that, everything else was good!",late_delivery
+90,2809fc6279fd4dd858e5634ed7bf3c9f,Relógio lindo,Beautiful watch,positive
+91,373ef31f5fbe8a016d95b32e4bbadc4e,"Recebi o produto, recomendo a loja.","I received the product, I recommend the store.",positive
+92,ff768434e774e5e5d0f7b58ba74a9ff5,Produto igual a da foto. Amei o meu pedido. Super recomendo..,The product is exactly as pictured. I loved my order. I highly recommend it.,positive
+93,99c5ea2671062d81fbf84121d17e185f,"Produto chegou em ótimo estado, antes do previsto, e recomendo pneu de boa qualidade.","The product arrived in excellent condition, earlier than expected, and I recommend it; it's a good quality tire.",positive
+94,f38df4c594e789adada7375d42821935,confirmado entregue dentro do prazo.obrigada,"Confirmed, delivered on time. Thank you.",positive
+95,c893e4fbbf5956ea76041743cb0b4cba,compra eficiente estou satisfeita,"Efficient purchase, I am satisfied.",positive
+96,6bdde13eb6b95269155c9d290bc304ff,"Produto muito inferior ao que é apresentado na foto e descrição,não gostei e fiz a troca.",The product is far inferior to what is shown in the photo and description; I didn't like it and exchanged it.,quality
+97,fa343743df5436a7f4eaa22b4a20be4f,"Estou devolvendo o produto, no anuncio diz que é 1,40mt o que foi entregue 70cm, não cobre metade do banco do carro.","I am returning the product. The advertisement says it is 1.40 meters, but what was delivered is 70 cm, which doesn't even cover half of the car seat.",quality
+98,ba0d7c545dd9f1cadb32915c6910f2a5,bom serviço.,Good service.,positive
+99,24ffd945ef249ce71f748d2a5a5d7a33,Muito boa a loja e sincera a negociação.,The store was very good and the negotiation was honest.,positive
+100,0d8b0fcefdfd6f8f13af982ade4e6c3f,"Entregue antes do tempo previsto, o produto tem uma boa qualidade.","Delivered ahead of schedule, the product is of good quality.",positive
